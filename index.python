@@ -1,0 +1,11 @@
+# Crate a list pf things i like
+my_list = ["music", "football", "eating", "sleeping", "coding"]
+
+# change on item in the list
+my_list[2] = " exercising"   #changed "sleeping" to "exercising"
+#print the first and last item
+print("First_item:", my_list[0])
+print("last_item:", my_list[-1])
+
+#print the list length
+print("list length:", len(my_list))
